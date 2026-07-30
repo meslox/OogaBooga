@@ -27,7 +27,7 @@ Built entirely with Python's standard library, OogaBooga focuses on keeping thin
 ## 📸 Preview
 
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/bdee4ce0-859d-4937-abaf-88dfef2696f6" alt="OogaBooga terminal preview" width="850">
+  <img width="1025" height="898" alt="Image" src="https://github.com/user-attachments/assets/4305ce15-3be2-47a8-a907-a7d86aa96783" />
 </p>
 
 ---
